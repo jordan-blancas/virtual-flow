@@ -2,7 +2,7 @@
 import { motion } from "framer-motion";
 
 const beneficios = [
-  { icono: "⏱️", titulo: "Recupera tu tiempo", texto: "Las tareas repetitivas se hacen solas." },
+  { icono: "⏱️", titulo: "Recupera tu tiempo", texto: "Automatizamos las tareas repetitivas con reglas claras." },
   { icono: "📈", titulo: "Vende las 24 horas", texto: "Reservas y cobros sin que intervengas." },
   { icono: "📊", titulo: "Todo en un panel", texto: "Controla tu negocio desde cualquier lugar." },
 ];
@@ -49,9 +49,9 @@ export default function Hero() {
             {...fade(0.1)}
             className="mt-7 text-4xl font-bold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl"
           >
-            Pon tu negocio en{" "}
+            Tecnología para transformar{" "}
             <span className="bg-gradient-to-r from-yellow-200 via-yellow-300 to-orange-300 bg-clip-text text-transparent">
-              piloto automático
+              negocios y conocimiento
             </span>
           </motion.h1>
 
@@ -73,7 +73,7 @@ export default function Hero() {
               href="#formulario"
               className="inline-flex items-center justify-center gap-2 rounded-xl bg-yellow-400 px-7 py-3.5 font-semibold text-indigo-950 shadow-[0_12px_32px_rgba(250,204,21,0.25)] transition hover:-translate-y-0.5 hover:bg-yellow-300"
             >
-              Reserva tu sesión <span aria-hidden="true">↗</span>
+              Reserva una consulta de diagnóstico <span aria-hidden="true">↗</span>
             </a>
             <a
               href="#proyectos"

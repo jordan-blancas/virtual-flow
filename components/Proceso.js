@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 const pasos = [
   {
     titulo: "Agenda tu sesión",
-    descripcion: "Elige el día y la hora que mejor te convengan desde el calendario online.",
+    descripcion: "Elige el día y la hora que mejor te convengan desde el calendario en línea.",
     entrega: "Tu espacio reservado",
   },
   {
@@ -13,13 +13,13 @@ const pasos = [
     entrega: "Mapa de tu proceso",
   },
   {
-    titulo: "Business Model Canvas",
+    titulo: "Lienzo de modelo de negocio (Business Model Canvas)",
     descripcion: "Ordenamos tu modelo de negocio para ver con claridad dónde automatizar primero.",
-    entrega: "Tu Canvas completo",
+    entrega: "Tu lienzo completo",
   },
   {
     titulo: "Plan de automatización",
-    descripcion: "Priorizamos las automatizaciones de mayor retorno y definimos el stack ideal.",
+    descripcion: "Priorizamos las automatizaciones de mayor retorno y definimos las tecnologías e integraciones ideales.",
     entrega: "Plan paso a paso",
   },
   {
@@ -43,7 +43,7 @@ export default function Proceso() {
           <span className="text-xs font-bold tracking-widest text-indigo-600">NUESTRO PROCESO</span>
           <h2 className="mt-3 text-4xl font-bold tracking-tight sm:text-5xl">¿Cómo trabajamos?</h2>
           <p className="mt-5 text-lg text-gray-600">
-            Un camino claro, de la primera sesión a tu negocio funcionando solo.
+            Un camino claro, de la primera sesión a tu negocio con procesos automatizados.
           </p>
         </div>
 

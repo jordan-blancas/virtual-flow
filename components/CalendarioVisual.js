@@ -1,10 +1,19 @@
 
 
-import { DayPicker } from "react-day-picker";
+import { DayPicker, labelDayButton } from "react-day-picker";
 import "react-day-picker/dist/style.css";
 import { es } from "date-fns/locale";
 import { useMemo } from "react";
 import styles from "./Formulario.module.css";
+
+const calendarioEtiquetas = {
+  labelNext: () => "Ir al mes siguiente",
+  labelPrevious: () => "Ir al mes anterior",
+  labelDayButton: (date, modifiers, options, dateLib) =>
+    labelDayButton(date, modifiers, options, dateLib)
+      .replace("Today, ", "Hoy, ")
+      .replace(", selected", ", seleccionado"),
+};
 
 function parseLocalDate(value) {
   const [year, month, day] = value.split("-").map(Number);
@@ -69,6 +78,7 @@ export default function CalendarioVisual({ fecha, setFecha, hora, setHora, dispo
           <DayPicker
             mode="single"
             locale={es}
+            labels={calendarioEtiquetas}
             selected={fecha ? parseLocalDate(fecha) : undefined}
             onSelect={(date) => {
               const nextDate = date ? formatLocalDate(date) : "";

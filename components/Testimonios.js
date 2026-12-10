@@ -4,17 +4,17 @@ import { motion } from "framer-motion";
 const proyectos = [
   {
     nombre: "Elite Cultural",
-    sector: "Comunidad y marketplace",
-    descripcion: "Comunidad online y marketplace para emprendedores culturales.",
+    sector: "Comunidad y mercado digital",
+    descripcion: "Comunidad en línea y mercado digital para emprendedores culturales.",
     problema: "Los emprendedores culturales vendían de forma dispersa, sin un lugar común donde ser descubiertos.",
-    solucion: "Un marketplace con perfiles, catálogo y pagos integrados, y una comunidad que se gestiona casi sola.",
-    funciones: ["Perfiles y catálogo por emprendedor", "Cobros online integrados", "Avisos y bienvenida automáticos", "Panel de administración"],
+    solucion: "Un mercado digital con perfiles, catálogo y pagos integrados, y procesos de comunidad automatizados.",
+    funciones: ["Perfiles y catálogo por emprendedor", "Cobros en línea integrados", "Avisos y bienvenida automáticos", "Panel de administración"],
     stack: ["Next.js", "Supabase", "Stripe", "n8n", "Bot de WhatsApp", "IA"],
   },
   {
     nombre: "Fitbase.Club",
     sector: "Fitness y gimnasios",
-    descripcion: "Plataforma para gestión de gimnasios y comunidad online.",
+    descripcion: "Plataforma para gestión de gimnasios y comunidad en línea.",
     problema: "Los gimnasios controlaban membresías y pagos a mano, con cobros atrasados y poco contacto con sus socios.",
     solucion: "Un sistema que gestiona socios, cobra membresías y mantiene a la comunidad activa sin trabajo manual.",
     funciones: ["Membresías y cobros recurrentes", "Recordatorios de vencimiento", "Control de asistencia", "Comunidad de socios"],
@@ -32,9 +32,9 @@ const proyectos = [
   {
     nombre: "Polimatas.Club",
     sector: "Educación y comunidad",
-    descripcion: "Comunidad online de aprendizaje colaborativo.",
+    descripcion: "Comunidad en línea de aprendizaje colaborativo.",
     problema: "Sumar miembros y mantenerlos participando dependía de tareas manuales de los administradores.",
-    solucion: "Una comunidad donde las altas, los accesos y las notificaciones ocurren solos, con un asistente que orienta a los miembros.",
+    solucion: "Una comunidad donde las altas, los accesos y las notificaciones se gestionan de forma automática, con un asistente que orienta a los miembros.",
     funciones: ["Alta y acceso automático", "Contenido por niveles", "Notificaciones a la comunidad", "Asistente con IA"],
     stack: ["Next.js", "Supabase", "n8n", "IA", "Bot de Discord", "Resend"],
   },
@@ -54,7 +54,7 @@ export default function Testimonios() {
           <span className="text-xs font-bold tracking-widest text-indigo-600">PROYECTOS</span>
           <h2 className="mt-3 text-4xl font-bold tracking-tight sm:text-5xl">Proyectos realizados</h2>
           <p className="mt-5 text-lg text-gray-600">
-            Plataformas reales que hoy funcionan en piloto automático, con la tecnología que usamos para construirlas.
+            Plataformas reales que hoy automatizan procesos de negocio, con las tecnologías que usamos para construirlas.
           </p>
         </div>
 
@@ -96,7 +96,7 @@ export default function Testimonios() {
               </ul>
 
               <div className="mt-auto border-t border-indigo-100 pt-5">
-                <p className="mt-5 text-xs font-bold tracking-widest text-gray-500">STACK</p>
+                <p className="mt-5 text-xs font-bold tracking-widest text-gray-500">TECNOLOGÍAS UTILIZADAS</p>
                 <ul className="mt-3 flex flex-wrap gap-2">
                   {p.stack.map((tecnologia) => (
                     <li
@@ -118,7 +118,7 @@ export default function Testimonios() {
             href="#formulario"
             className="mt-4 inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-yellow-400 px-6 py-3 font-semibold text-indigo-950 transition hover:bg-yellow-300"
           >
-            Reserva tu consulta de $50 USD <span aria-hidden="true">↗</span>
+            Reserva tu consulta de diagnóstico ($50 USD) <span aria-hidden="true">↗</span>
           </a>
         </div>
       </motion.div>

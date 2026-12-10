@@ -84,7 +84,7 @@ export default function Paquetes() {
                     : "border border-indigo-200 bg-indigo-50 text-indigo-800 hover:bg-indigo-100"
                 }`}
               >
-                Evaluar en una consulta de $50 USD <span aria-hidden="true">↗</span>
+                Reservar consulta de diagnóstico ($50 USD) <span aria-hidden="true">↗</span>
               </a>
             </motion.article>
           ))}

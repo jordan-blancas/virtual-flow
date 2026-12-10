@@ -45,8 +45,8 @@ export default function AreasDeTrabajo() {
             Tres frentes, un mismo propósito
           </h2>
           <p className="mt-5 text-lg text-gray-600">
-            Desarrollamos soluciones digitales, impulsamos la investigación aplicada e integramos
-            inteligencia artificial para transformar organizaciones, procesos y conocimiento.
+            Así llevamos esa visión al día a día: priorizamos la automatización para negocios, sostenemos
+            ELABS como motor de investigación y acercamos la inteligencia artificial a la formación.
           </p>
         </div>
 

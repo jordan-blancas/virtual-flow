@@ -27,7 +27,7 @@ export default function Formulario() {
         setDisponibilidad(data.disponibilidad);
         setOcupados(data.ocupados);
         setAgendaAviso(data.sincronizada === false
-          ? "Horarios disponibles. El bloqueo compartido se activará al configurar la agenda."
+          ? "Horarios disponibles. Confirmaremos tu cita exacta al completar la reserva."
           : "");
         setAgendaCargada(true);
       })
@@ -36,7 +36,7 @@ export default function Formulario() {
           setDisponibilidad(generarDisponibilidad());
           setOcupados([]);
           setAgendaError("");
-          setAgendaAviso("Horarios disponibles. El bloqueo compartido se activará al configurar la agenda.");
+          setAgendaAviso("Horarios disponibles. Confirmaremos tu cita exacta al completar la reserva.");
           setAgendaCargada(true);
         }
       });
@@ -82,7 +82,7 @@ export default function Formulario() {
             setDisponibilidad(availability.disponibilidad);
             setOcupados(availability.ocupados);
             setAgendaAviso(availability.sincronizada === false
-              ? "Horarios disponibles. El bloqueo compartido se activará al configurar la agenda."
+              ? "Horarios disponibles. Confirmaremos tu cita exacta al completar la reserva."
               : "");
             setHora("");
           }
@@ -110,17 +110,17 @@ export default function Formulario() {
         <div className={styles.intro}>
           <span className={styles.eyebrow}>VIRTUAL FLOW · RESERVAS</span>
           <h2 className={styles.title}>
-            Deja de operar a mano. <span>Diseñemos tu piloto automático.</span>
+            Deja de operar a mano. <span>Diseñemos tu plan de automatización.</span>
           </h2>
           <p className={styles.lead}>
             En una sesión 1 a 1 analizamos cómo funciona tu negocio hoy y te mostramos qué automatizar primero para ganar tiempo y vender más.
           </p>
           <div className={styles.trustList}>
             <p><span className={styles.trustDot} /> Estudiamos tu negocio y detectamos dónde pierdes tiempo y dinero</p>
-            <p><span className={styles.trustDot} /> Armamos tu Business Model Canvas</p>
+            <p><span className={styles.trustDot} /> Armamos tu lienzo de modelo de negocio (Business Model Canvas)</p>
             <p><span className={styles.trustDot} /> Mapeamos tu proceso actual, de la primera consulta al cobro</p>
             <p><span className={styles.trustDot} /> Priorizamos qué automatizar primero según su retorno</p>
-            <p><span className={styles.trustDot} /> Te recomendamos las herramientas y el stack ideal</p>
+            <p><span className={styles.trustDot} /> Te recomendamos las herramientas y las tecnologías e integraciones ideales</p>
             <p><span className={styles.trustDot} /> Definimos tu embudo de reservas, pagos y seguimiento</p>
             <p><span className={styles.trustDot} /> Sales con un plan de automatización a tu medida</p>
           </div>
