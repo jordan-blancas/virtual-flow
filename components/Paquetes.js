@@ -5,9 +5,9 @@ const paquetes = [
     etiqueta: "PRIMER PASO",
     titulo: "Piloto operativo",
     precio: "Desde $1,200 USD",
-    descripcion: "Automatiza un proceso importante de tu negocio y valida el impacto antes de escalar.",
+    descripcion: "Automatiza un proceso importante de tu organización o proyecto y valida el impacto antes de escalar.",
     entregables: [
-      "1 proceso de negocio priorizado",
+      "1 proceso priorizado de la organización",
       "Hasta 3 flujos y 3 herramientas conectadas",
       "Configuración, pruebas y manejo básico de errores",
       "Documentación y sesión de entrega",
@@ -18,7 +18,7 @@ const paquetes = [
     etiqueta: "PARA CRECER",
     titulo: "Sistema conectado",
     precio: "Cotización a medida",
-    descripcion: "Para conectar varias áreas, canales y sistemas con automatizaciones más avanzadas.",
+    descripcion: "Para conectar varias áreas, equipos, canales y sistemas con automatizaciones más avanzadas.",
     entregables: [
       "Varios procesos y herramientas conectadas",
       "Bots e integraciones con IA, si aportan valor",
@@ -45,7 +45,7 @@ export default function Paquetes() {
             Empieza con lo que más impacto puede tener
           </h2>
           <p className="mt-5 text-lg text-gray-600">
-            Son referencias para orientarte, no una compra inmediata. Primero tenemos que entender tu negocio y confirmaremos juntos el alcance y la inversión.
+            Son referencias para orientarte, no una compra inmediata. Primero tenemos que entender tu organización y confirmaremos juntos el alcance y la inversión.
           </p>
         </div>
 

@@ -20,7 +20,7 @@ const enlaces = [
   },
   {
     nombre: "WhatsApp",
-    href: "https://wa.me/51908741120?text=Hola%2C%20Jordan.%20Llegu%C3%A9%20desde%20Virtual%20Flow%20y%20quiero%20conversar%20sobre%20c%C3%B3mo%20automatizar%20mi%20negocio.",
+    href: "https://wa.me/51908741120?text=Hola%2C%20Jordan.%20Llegu%C3%A9%20desde%20Virtual%20Flow%20y%20quiero%20conversar%20sobre%20c%C3%B3mo%20automatizar%20procesos%20en%20mi%20organizaci%C3%B3n.",
     Icono: FaWhatsapp,
   },
 ];
@@ -30,7 +30,7 @@ export default function Perfil() {
     <section id="perfil" className="bg-gradient-to-r from-indigo-50 via-white to-purple-50 px-4 py-8 text-gray-800 sm:py-10">
       <div className="mx-auto max-w-6xl">
         <h2 className="text-center text-xl font-bold text-gray-950 sm:text-2xl">
-          Ingeniería aplicada a tu negocio
+          Ingeniería aplicada a organizaciones e investigación
         </h2>
 
         <motion.div
@@ -53,7 +53,7 @@ export default function Perfil() {
             CEO de Virtual Flow · Ingeniero consultor · Docente universitario e investigador
           </p>
           <p className="col-span-2 whitespace-normal text-sm leading-relaxed text-gray-600 sm:col-start-2 sm:col-span-1 sm:text-base">
-            Mi formación me enseñó a analizar sistemas completos, entender cómo interactúan sus partes y diseñar soluciones confiables. En Virtual Flow aplico ese enfoque a los procesos de cada negocio: identificamos tareas manuales y oportunidades de mejora, y las convertimos en soluciones digitales y automatizaciones prácticas. Desde Virtual Flow impulso además ELABS, nuestra iniciativa de investigación aplicada, y programas de formación en inteligencia artificial para docentes universitarios e investigadores.
+            Mi formación me enseñó a analizar sistemas completos, entender cómo interactúan sus partes y diseñar soluciones confiables. En Virtual Flow aplico ese enfoque a los procesos de empresas, universidades, equipos de investigación y otras organizaciones: identificamos tareas manuales y oportunidades de mejora, y las convertimos en soluciones digitales y automatizaciones prácticas. Desde Virtual Flow impulso además ELABS, nuestra iniciativa de investigación aplicada, y programas de formación en inteligencia artificial para docentes universitarios, investigadores y equipos institucionales.
           </p>
         </motion.div>
 

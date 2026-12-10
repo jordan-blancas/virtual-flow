@@ -15,11 +15,11 @@ const servicios = [
 ];
 
 const redConocimiento = [
-  { nombre: "Publicaciones", x: 18, y: 16 },
-  { nombre: "Proyectos", x: 82, y: 14 },
-  { nombre: "Investigadores", x: 90, y: 58 },
-  { nombre: "Datos", x: 50, y: 72 },
-  { nombre: "Herramientas", x: 10, y: 56 },
+  { nombre: "Publicaciones", x: 20, y: 12 },
+  { nombre: "Proyectos", x: 80, y: 12 },
+  { nombre: "Investigadores", x: 84, y: 50 },
+  { nombre: "Datos", x: 50, y: 66 },
+  { nombre: "Herramientas", x: 16, y: 50 },
 ];
 
 const ciclo = [
@@ -45,8 +45,9 @@ export default function AreasDeTrabajo() {
             Tres frentes, un mismo propósito
           </h2>
           <p className="mt-5 text-lg text-gray-600">
-            Así llevamos esa visión al día a día: priorizamos la automatización para negocios, sostenemos
-            ELABS como motor de investigación y acercamos la inteligencia artificial a la formación.
+            Desarrollamos software, IA, automatización e infraestructura digital para empresas, universidades,
+            equipos de investigación y otras organizaciones, tanto en iniciativas del ecosistema como en
+            colaboración con terceros, también en otros países.
           </p>
         </div>
 
@@ -56,15 +57,15 @@ export default function AreasDeTrabajo() {
             className="flex flex-col rounded-2xl border-2 border-indigo-300 bg-white p-7 shadow-[0_12px_40px_rgba(79,70,229,0.12)] lg:col-span-1"
           >
             <span className="w-fit rounded-full bg-yellow-100 px-3 py-1 text-xs font-semibold text-yellow-800">
-              PRIORIDAD COMERCIAL
+              SOFTWARE Y AUTOMATIZACIÓN
             </span>
             <span className="mt-5 grid h-12 w-12 place-items-center rounded-xl bg-gradient-to-br from-indigo-600 to-purple-700 text-white shadow-lg shadow-indigo-600/25">
               <BoltIcon className="h-6 w-6" />
             </span>
-            <h3 className="mt-5 text-xl font-semibold">Automatización empresarial</h3>
+            <h3 className="mt-5 text-xl font-semibold">Software y automatización</h3>
             <p className="mt-2 leading-relaxed text-gray-600">
               Sitios web, comunidades, plataformas y mercados digitales con reservas, pagos, bots e
-              integraciones, para que tu negocio opere con menos trabajo manual.
+              integraciones, para que equipos y organizaciones operen con menos trabajo manual.
             </p>
             <ul className="mt-5 flex flex-wrap gap-2">
               {servicios.map((s) => (
@@ -88,11 +89,11 @@ export default function AreasDeTrabajo() {
             <h3 className="mt-5 text-xl font-semibold">ELABS · Investigación aplicada</h3>
             <p className="mt-2 leading-relaxed text-gray-600">
               Iniciativa de investigación aplicada impulsada por Virtual Flow, dedicada a producir
-              conocimiento y explorar nuevas soluciones tecnológicas.
+              conocimiento y explorar nuevas soluciones tecnológicas junto a equipos de investigación.
             </p>
 
             <div className="relative mt-6 h-40 w-full">
-              <svg viewBox="0 0 100 80" role="img" aria-label="Red de conocimiento de ELABS: publicaciones, proyectos, investigadores, datos y herramientas" className="h-full w-full">
+              <svg viewBox="0 0 100 84" role="img" aria-label="Red de conocimiento de ELABS: publicaciones, proyectos, investigadores, datos y herramientas" className="h-full w-full">
                 <circle cx="50" cy="40" r="10" fill="#facc15" />
                 <text x="50" y="43" textAnchor="middle" fontSize="4.5" fontWeight="700" fill="#24134d">ELABS</text>
                 {redConocimiento.map((n, i) => (
@@ -126,7 +127,7 @@ export default function AreasDeTrabajo() {
             <h3 className="mt-5 text-xl font-semibold">Inteligencia artificial y formación</h3>
             <p className="mt-2 leading-relaxed text-gray-600">
               Inteligencia artificial, agentes, análisis de datos y herramientas digitales, con
-              capacitación pensada especialmente para docentes universitarios e investigadores.
+              capacitación para universidades, docentes, investigadores y equipos de organizaciones.
             </p>
 
             <ol className="mt-6 flex flex-wrap items-center justify-center gap-2 text-xs font-semibold text-indigo-700">
@@ -146,6 +147,9 @@ export default function AreasDeTrabajo() {
                 <span>↺</span>
               </li>
             </ol>
+            <p className="mt-3 text-center text-xs text-gray-500">
+              Cada solución genera nuevas preguntas de investigación y vuelve a empezar el ciclo.
+            </p>
           </motion.article>
         </div>
       </motion.div>

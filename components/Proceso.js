@@ -8,14 +8,14 @@ const pasos = [
     entrega: "Tu espacio reservado",
   },
   {
-    titulo: "Diagnóstico de tu negocio",
-    descripcion: "Conversamos sobre tu proceso actual, tus objetivos y las herramientas que ya usas.",
-    entrega: "Mapa de tu proceso",
+    titulo: "Diagnóstico de tu organización",
+    descripcion: "Conversamos sobre los procesos actuales, los objetivos y las herramientas que ya usa tu organización.",
+    entrega: "Mapa de procesos",
   },
   {
-    titulo: "Lienzo de modelo de negocio",
-    descripcion: "Ordenamos tu modelo de negocio para ver con claridad dónde automatizar primero.",
-    entrega: "Tu lienzo completo",
+    titulo: "Lienzo de modelo de negocio u operación",
+    descripcion: "Ordenamos el modelo de negocio, programa o proyecto para ver con claridad dónde automatizar primero.",
+    entrega: "Lienzo completo",
   },
   {
     titulo: "Plan de automatización",
@@ -43,7 +43,7 @@ export default function Proceso() {
           <span className="text-xs font-bold tracking-widest text-indigo-600">NUESTRO PROCESO</span>
           <h2 className="mt-3 text-4xl font-bold tracking-tight sm:text-5xl">¿Cómo trabajamos?</h2>
           <p className="mt-5 text-lg text-gray-600">
-            Un camino claro, de la primera sesión a tu negocio con procesos automatizados.
+            Un camino claro, de la primera sesión a una organización con procesos automatizados, trazables y medibles.
           </p>
         </div>
 

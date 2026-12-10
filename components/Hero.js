@@ -2,20 +2,20 @@
 import { motion } from "framer-motion";
 
 const beneficios = [
-  { icono: "⏱️", titulo: "Recupera tu tiempo", texto: "Automatizamos las tareas repetitivas con reglas claras." },
-  { icono: "📈", titulo: "Vende las 24 horas", texto: "Reservas y cobros sin que intervengas." },
-  { icono: "📊", titulo: "Todo en un panel", texto: "Controla tu negocio desde cualquier lugar." },
+  { icono: "🏛️", titulo: "Procesos más ágiles", texto: "Automatizamos tareas repetitivas en equipos, áreas y programas." },
+  { icono: "🔬", titulo: "Investigación aplicada", texto: "Convertimos preguntas y datos en soluciones tecnológicas." },
+  { icono: "🤖", titulo: "IA y formación", texto: "Incorporamos inteligencia artificial con capacitación para su equipo." },
 ];
 
 const proceso = [
   { titulo: "Agenda tu sesión", texto: "Eliges día y hora en segundos." },
-  { titulo: "Analizamos tu negocio", texto: "Mapeamos tu proceso y armamos tu lienzo." },
-  { titulo: "Lo ponemos en marcha", texto: "Implementamos tu automatización a medida." },
+  { titulo: "Analizamos tu organización", texto: "Mapeamos procesos, objetivos y recursos disponibles." },
+  { titulo: "Lo ponemos en marcha", texto: "Implementamos una solución a la medida del proyecto." },
 ];
 
 const cifras = [
-  { valor: "24/7", etiqueta: "Reservas y cobros" },
-  { valor: "100%", etiqueta: "A tu medida" },
+  { valor: "IA", etiqueta: "Automatización y análisis de datos" },
+  { valor: "100%", etiqueta: "A la medida de cada proyecto" },
   { valor: "I+D", etiqueta: "Investigación aplicada con ELABS" },
 ];
 
@@ -35,23 +35,23 @@ export default function Hero() {
         <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.05)_1px,transparent_1px)] bg-[size:48px_48px] [mask-image:linear-gradient(to_bottom,transparent,black_20%,black_80%,transparent)]" />
       </div>
 
-      <div className="mx-auto grid min-h-screen max-w-7xl items-center gap-14 px-5 py-24 sm:px-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
+      <div className="mx-auto grid max-w-7xl items-start gap-14 px-5 pb-20 pt-12 sm:px-8 sm:pt-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
         <div>
           <motion.span
             {...fade(0)}
             className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-xs font-semibold tracking-wide text-white/90 backdrop-blur-md"
           >
             <span className="h-1.5 w-1.5 rounded-full bg-yellow-300 shadow-[0_0_12px_rgba(253,224,71,0.9)]" />
-            VIRTUAL FLOW · EMPRESA TECNOLÓGICA INDEPENDIENTE
+            VIRTUAL FLOW · SOFTWARE, IA E INFRAESTRUCTURA DIGITAL
           </motion.span>
 
           <motion.h1
             {...fade(0.1)}
             className="mt-7 text-4xl font-bold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl"
           >
-            Tecnología para transformar{" "}
+            Tecnología para impulsar{" "}
             <span className="bg-gradient-to-r from-yellow-200 via-yellow-300 to-orange-300 bg-clip-text text-transparent">
-              negocios y conocimiento
+              organizaciones e investigación
             </span>
           </motion.h1>
 
@@ -65,7 +65,7 @@ export default function Hero() {
           </motion.p>
 
           <motion.p {...fade(0.25)} className="mt-4 max-w-xl text-base leading-relaxed text-white/75">
-            Automatizamos tareas, agendamos clientes y conectamos con sistemas de pago. Todo sin complicarte.
+            Trabajamos con empresas, universidades, equipos de investigación y otras organizaciones, también en otros países.
           </motion.p>
 
           <motion.div {...fade(0.3)} className="mt-9 flex flex-col gap-3 sm:flex-row">
@@ -99,7 +99,7 @@ export default function Hero() {
           transition={{ duration: 0.9, delay: 0.25 }}
           className="rounded-3xl border border-white/25 bg-gradient-to-br from-white/20 to-white/5 p-6 shadow-[0_30px_80px_rgba(30,16,86,0.45)] backdrop-blur-2xl sm:p-8"
         >
-          <p className="text-xs font-bold tracking-widest text-yellow-300">LO QUE GANAS</p>
+          <p className="text-xs font-bold tracking-widest text-yellow-300">LO QUE APORTAMOS</p>
           <ul className="mt-4 space-y-3">
             {beneficios.map((b) => (
               <li key={b.titulo} className="flex items-start gap-4 rounded-2xl border border-white/15 bg-white/10 p-4">

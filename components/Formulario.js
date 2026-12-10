@@ -110,19 +110,19 @@ export default function Formulario() {
         <div className={styles.intro}>
           <span className={styles.eyebrow}>VIRTUAL FLOW · RESERVAS</span>
           <h2 className={styles.title}>
-            Deja de operar a mano. <span>Diseñemos tu plan de automatización.</span>
+            Deja de operar a mano. <span>Diseñemos el plan de automatización de tu organización.</span>
           </h2>
           <p className={styles.lead}>
-            En una sesión 1 a 1 analizamos cómo funciona tu negocio hoy y te mostramos qué automatizar primero para ganar tiempo y vender más.
+            En una sesión 1 a 1 analizamos cómo funciona hoy tu organización y te mostramos qué automatizar primero para ganar tiempo, mejorar la atención y ordenar la información.
           </p>
           <div className={styles.trustList}>
-            <p><span className={styles.trustDot} /> Estudiamos tu negocio y detectamos dónde pierdes tiempo y dinero</p>
-            <p><span className={styles.trustDot} /> Armamos tu lienzo de modelo de negocio</p>
-            <p><span className={styles.trustDot} /> Mapeamos tu proceso actual, de la primera consulta al cobro</p>
-            <p><span className={styles.trustDot} /> Priorizamos qué automatizar primero según su retorno</p>
+            <p><span className={styles.trustDot} /> Estudiamos tu organización y detectamos dónde se pierden tiempo y recursos</p>
+            <p><span className={styles.trustDot} /> Armamos el lienzo de modelo de negocio, programa o proyecto</p>
+            <p><span className={styles.trustDot} /> Mapeamos el proceso actual, de la primera consulta a la entrega o el cobro</p>
+            <p><span className={styles.trustDot} /> Priorizamos qué automatizar primero según su impacto y retorno</p>
             <p><span className={styles.trustDot} /> Te recomendamos las herramientas y las tecnologías e integraciones ideales</p>
-            <p><span className={styles.trustDot} /> Definimos tu embudo de reservas, pagos y seguimiento</p>
-            <p><span className={styles.trustDot} /> Sales con un plan de automatización a tu medida</p>
+            <p><span className={styles.trustDot} /> Definimos el flujo de reservas, inscripciones, pagos y seguimiento</p>
+            <p><span className={styles.trustDot} /> Sales con un plan de automatización a la medida de tu organización</p>
           </div>
           <p className={styles.consultationPrice}>
             La consulta cuesta <strong>$50 USD</strong> y se paga al reservar. Si contratas una implementación con nosotros dentro de 30 días, descontamos ese monto del proyecto.
@@ -179,7 +179,7 @@ export default function Formulario() {
 
             <label className={`${styles.field} ${styles.messageField}`}>
               <span>¿En qué necesitas ayuda? <em>Opcional</em></span>
-              <textarea name="mensaje" rows={3} maxLength={2000} placeholder="Cuéntanos brevemente qué tienes en mente" />
+              <textarea name="mensaje" rows={3} maxLength={2000} placeholder="Cuéntanos brevemente qué necesita tu organización o equipo" />
             </label>
 
             {error && <p className={styles.error} role="alert">{error}</p>}

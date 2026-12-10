@@ -3,7 +3,7 @@ import { FaWhatsapp } from "react-icons/fa6";
 import styles from "./Footer.module.css";
 
 export default function Footer() {
-  const whatsappUrl = "https://wa.me/51908741120?text=Hola%2C%20Jordan.%20Llegu%C3%A9%20desde%20Virtual%20Flow%20y%20quiero%20conversar%20sobre%20c%C3%B3mo%20automatizar%20mi%20negocio.";
+  const whatsappUrl = "https://wa.me/51908741120?text=Hola%2C%20Jordan.%20Llegu%C3%A9%20desde%20Virtual%20Flow%20y%20quiero%20conversar%20sobre%20c%C3%B3mo%20automatizar%20procesos%20en%20mi%20organizaci%C3%B3n.";
 
   return (
     <footer className={styles.footer}>

@@ -54,7 +54,7 @@ export default function Testimonios() {
           <span className="text-xs font-bold tracking-widest text-indigo-600">PROYECTOS</span>
           <h2 className="mt-3 text-4xl font-bold tracking-tight sm:text-5xl">Proyectos realizados</h2>
           <p className="mt-5 text-lg text-gray-600">
-            Plataformas reales que hoy automatizan procesos de negocio, con las tecnologías que usamos para construirlas.
+            Plataformas reales que hoy automatizan procesos de comunidades y organizaciones, con las tecnologías que usamos para construirlas.
           </p>
         </div>
 
@@ -113,7 +113,7 @@ export default function Testimonios() {
         </div>
 
         <div className="mt-12 text-center">
-          <p className="text-gray-600">¿Quieres saber qué podríamos automatizar en tu negocio?</p>
+          <p className="text-gray-600">¿Quieres saber qué podríamos automatizar en tu organización?</p>
           <a
             href="#formulario"
             className="mt-4 inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-yellow-400 px-6 py-3 font-semibold text-indigo-950 transition hover:bg-yellow-300"

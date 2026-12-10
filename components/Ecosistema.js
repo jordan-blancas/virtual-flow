@@ -10,7 +10,9 @@ const nodos = [
   { nombre: "VATIO", detalle: "Negocios y estrategia" },
   { nombre: "ELABS", detalle: "Investigación aplicada" },
   { nombre: "iWatt.club", detalle: "Inteligencia energética" },
-  { nombre: "Clientes propios", detalle: "Productos y proyectos" },
+  { nombre: "Colaboración", detalle: "Internacional" },
+  { nombre: "Universidades", detalle: "Investigación y docencia" },
+  { nombre: "Empresas", detalle: "Organizaciones externas" },
 ].map((nodo, i, lista) => {
   const angulo = (-90 + (360 / lista.length) * i) * (Math.PI / 180);
   return {
@@ -19,6 +21,17 @@ const nodos = [
     y: Math.round(CY + RY * Math.sin(angulo)),
   };
 });
+
+// Desplaza cada trayectoria a un lado del enlace para que ida y retorno no se superpongan.
+const OFFSET = 7;
+function trayectoria(n, sentido) {
+  const dx = n.x - CX;
+  const dy = n.y - CY;
+  const largo = Math.hypot(dx, dy);
+  const ox = (-dy / largo) * OFFSET * sentido;
+  const oy = (dx / largo) * OFFSET * sentido;
+  return { ox, oy };
+}
 
 export default function Ecosistema() {
   return (
@@ -38,18 +51,22 @@ export default function Ecosistema() {
         <div>
           <span className="text-xs font-bold tracking-widest text-yellow-300">ECOSISTEMA</span>
           <h2 className="mt-3 text-4xl font-bold tracking-tight sm:text-5xl">
-            Una empresa independiente, <span className="text-yellow-300">un ecosistema conectado</span>
+            Un núcleo tecnológico, <span className="text-yellow-300">un ecosistema que aprende</span>
           </h2>
           <p className="mt-5 max-w-lg text-lg leading-relaxed text-white/85">
-            Virtual Flow es una empresa tecnológica independiente, con productos, propiedad intelectual y
-            clientes propios. Además, construimos la infraestructura tecnológica que conecta a las demás
-            empresas del ecosistema.
+            Virtual Flow desarrolla software, inteligencia artificial, automatización e infraestructura
+            digital, tanto para iniciativas del ecosistema como en colaboración con organizaciones
+            externas, también en otros países.
+          </p>
+          <p className="mt-4 max-w-lg leading-relaxed text-white/80">
+            Lo que construimos viaja hacia cada iniciativa y cada organización; lo que aprendemos en el
+            camino regresa a Virtual Flow. Ese aprendizaje compartido mejora las siguientes soluciones.
           </p>
           <ul className="mt-8 space-y-3 text-white/90">
             <li className="flex gap-3"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-yellow-300" /><span><strong>VATIO</strong> — negocios, estrategia y activos energéticos.</span></li>
             <li className="flex gap-3"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-yellow-300" /><span><strong>ELABS</strong> — investigación aplicada y producción de conocimiento.</span></li>
             <li className="flex gap-3"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-yellow-300" /><span><strong>iWatt.club</strong> — inteligencia energética.</span></li>
-            <li className="flex gap-3"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-yellow-300" /><span><strong>Virtual Flow</strong> — software, IA, automatización, infraestructura digital y formación.</span></li>
+            <li className="flex gap-3"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-yellow-300" /><span><strong>Empresas, universidades y colaboración internacional</strong> — organizaciones con las que desarrollamos soluciones a medida.</span></li>
           </ul>
         </div>
 
@@ -57,36 +74,56 @@ export default function Ecosistema() {
           <svg
             viewBox="0 0 600 540"
             role="img"
-            aria-label="Ecosistema conectado por Virtual Flow: VATIO, ELABS, iWatt.club y clientes propios"
+            aria-label="Virtual Flow como núcleo que se conecta con VATIO, ELABS, iWatt.club, empresas, universidades y colaboración internacional; las soluciones fluyen hacia cada nodo y el aprendizaje regresa a Virtual Flow"
             className="h-auto w-full"
           >
-            {nodos.map((n, i) => (
-              <g key={`enlace-${n.nombre}`}>
-                <line x1={CX} y1={CY} x2={n.x} y2={n.y} stroke="rgba(255,255,255,0.28)" strokeWidth="1.5" strokeDasharray="4 6" />
-                <circle r="4.5" fill="#fde047">
-                  <animateMotion
-                    dur={`${3 + (i % 3) * 0.6}s`}
-                    begin={`${i * 0.4}s`}
-                    repeatCount="indefinite"
-                    path={`M ${n.x} ${n.y} L ${CX} ${CY}`}
-                  />
-                </circle>
-              </g>
-            ))}
+            {nodos.map((n, i) => {
+              const ida = trayectoria(n, 1);
+              const vuelta = trayectoria(n, -1);
+              const dur = `${3.2 + (i % 3) * 0.5}s`;
+              return (
+                <g key={`enlace-${n.nombre}`}>
+                  <line x1={CX} y1={CY} x2={n.x} y2={n.y} stroke="rgba(255,255,255,0.28)" strokeWidth="1.5" strokeDasharray="4 6" />
+                  <circle r="4.5" fill="#fde047">
+                    <animateMotion
+                      dur={dur}
+                      begin={`${i * 0.4}s`}
+                      repeatCount="indefinite"
+                      path={`M ${CX + ida.ox} ${CY + ida.oy} L ${n.x + ida.ox} ${n.y + ida.oy}`}
+                    />
+                  </circle>
+                  <circle r="4.5" fill="#c4b5fd" stroke="#ffffff" strokeWidth="1">
+                    <animateMotion
+                      dur={dur}
+                      begin={`${i * 0.4 + 1.6}s`}
+                      repeatCount="indefinite"
+                      path={`M ${n.x + vuelta.ox} ${n.y + vuelta.oy} L ${CX + vuelta.ox} ${CY + vuelta.oy}`}
+                    />
+                  </circle>
+                </g>
+              );
+            })}
 
-            <circle cx={CX} cy={CY} r="74" fill="rgba(250,204,21,0.12)" />
+            <circle cx={CX} cy={CY} r="74" fill="rgba(250,204,21,0.12)">
+              <animate attributeName="r" values="70;80;70" dur="3.2s" repeatCount="indefinite" />
+            </circle>
             <circle cx={CX} cy={CY} r="58" fill="#facc15" />
             <text x={CX} y={CY - 4} textAnchor="middle" fontSize="16" fontWeight="700" fill="#24134d">Virtual</text>
             <text x={CX} y={CY + 18} textAnchor="middle" fontSize="16" fontWeight="700" fill="#24134d">Flow</text>
 
             {nodos.map((n) => (
               <g key={n.nombre}>
-                <rect x={n.x - 66} y={n.y - 27} width="132" height="54" rx="14" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.45)" />
+                <rect x={n.x - 72} y={n.y - 27} width="144" height="54" rx="14" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.45)" />
                 <text x={n.x} y={n.y - 3} textAnchor="middle" fontSize="16" fontWeight="700" fill="#ffffff">{n.nombre}</text>
                 <text x={n.x} y={n.y + 16} textAnchor="middle" fontSize="11" fill="rgba(255,255,255,0.78)">{n.detalle}</text>
               </g>
             ))}
           </svg>
+
+          <ul className="mt-4 flex flex-wrap justify-center gap-x-6 gap-y-2 text-xs font-semibold text-white/85">
+            <li className="flex items-center gap-2"><span aria-hidden="true" className="h-2.5 w-2.5 rounded-full bg-yellow-300" />Soluciones, software e infraestructura</li>
+            <li className="flex items-center gap-2"><span aria-hidden="true" className="h-2.5 w-2.5 rounded-full border border-white bg-violet-300" />Aprendizaje y retroalimentación</li>
+          </ul>
         </div>
       </motion.div>
     </section>

@@ -14,17 +14,17 @@ import {
 const beneficios = [
   {
     titulo: "Recupera horas cada semana",
-    descripcion: "Las tareas repetitivas se ejecutan de forma automática y tu equipo se enfoca en lo que realmente hace crecer el negocio.",
+    descripcion: "Las tareas repetitivas se ejecutan de forma automática y tu equipo se enfoca en el trabajo de mayor valor: investigar, enseñar, decidir y crecer.",
     Icono: ClockIcon,
   },
   {
-    titulo: "Atiende y cobra en cualquier horario",
-    descripcion: "Tus clientes reservan y pagan a cualquier hora, sin que tengas que responder mensaje por mensaje.",
+    titulo: "Atención y gestión en cualquier horario",
+    descripcion: "Usuarios, estudiantes, socios o clientes reservan, se inscriben y pagan a cualquier hora, sin responder mensaje por mensaje.",
     Icono: ArrowTrendingUpIcon,
   },
   {
     titulo: "Control total en un panel",
-    descripcion: "Reservas, cobros y clientes en un solo lugar, disponible desde cualquier dispositivo.",
+    descripcion: "Reservas, cobros, inscripciones y datos en un solo lugar, disponible desde cualquier dispositivo.",
     Icono: ChartBarIcon,
   },
 ];
@@ -34,7 +34,7 @@ const automatizaciones = [
   { titulo: "Cobros y pagos en línea", Icono: CreditCardIcon },
   { titulo: "Facturación electrónica", Icono: DocumentTextIcon },
   { titulo: "Recordatorios y avisos", Icono: BellAlertIcon },
-  { titulo: "Seguimiento de clientes", Icono: UserGroupIcon },
+  { titulo: "Seguimiento de usuarios y contactos", Icono: UserGroupIcon },
   { titulo: "Reportes automáticos", Icono: ChartBarIcon },
 ];
 
@@ -51,10 +51,10 @@ export default function Beneficios() {
         <div className="mx-auto max-w-2xl text-center">
           <span className="text-xs font-bold tracking-widest text-indigo-600">BENEFICIOS</span>
           <h2 className="mt-3 text-4xl font-bold tracking-tight sm:text-5xl">
-            ¿Por qué automatizar tu negocio?
+            ¿Por qué automatizar los procesos de tu organización?
           </h2>
           <p className="mt-5 text-lg text-gray-600">
-            Menos trabajo manual, más clientes atendidos y procesos más claros de medir.
+            Menos trabajo manual, más personas atendidas y procesos más claros de medir en empresas, universidades y equipos de investigación.
           </p>
         </div>
 
