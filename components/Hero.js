@@ -9,7 +9,7 @@ const beneficios = [
 
 const proceso = [
   { titulo: "Agenda tu sesión", texto: "Eliges día y hora en segundos." },
-  { titulo: "Analizamos tu negocio", texto: "Mapeamos tu proceso y armamos tu Canvas." },
+  { titulo: "Analizamos tu negocio", texto: "Mapeamos tu proceso y armamos tu lienzo." },
   { titulo: "Lo ponemos en marcha", texto: "Implementamos tu automatización a medida." },
 ];
 

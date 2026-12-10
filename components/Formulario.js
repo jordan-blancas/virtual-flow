@@ -117,7 +117,7 @@ export default function Formulario() {
           </p>
           <div className={styles.trustList}>
             <p><span className={styles.trustDot} /> Estudiamos tu negocio y detectamos dónde pierdes tiempo y dinero</p>
-            <p><span className={styles.trustDot} /> Armamos tu lienzo de modelo de negocio (Business Model Canvas)</p>
+            <p><span className={styles.trustDot} /> Armamos tu lienzo de modelo de negocio</p>
             <p><span className={styles.trustDot} /> Mapeamos tu proceso actual, de la primera consulta al cobro</p>
             <p><span className={styles.trustDot} /> Priorizamos qué automatizar primero según su retorno</p>
             <p><span className={styles.trustDot} /> Te recomendamos las herramientas y las tecnologías e integraciones ideales</p>

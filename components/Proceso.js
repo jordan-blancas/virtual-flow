@@ -13,7 +13,7 @@ const pasos = [
     entrega: "Mapa de tu proceso",
   },
   {
-    titulo: "Lienzo de modelo de negocio (Business Model Canvas)",
+    titulo: "Lienzo de modelo de negocio",
     descripcion: "Ordenamos tu modelo de negocio para ver con claridad dónde automatizar primero.",
     entrega: "Tu lienzo completo",
   },
