@@ -53,7 +53,7 @@ export default function Perfil() {
             CEO de Virtual Flow · Ingeniero consultor · Docente universitario e investigador
           </p>
           <p className="col-span-2 whitespace-normal text-sm leading-relaxed text-gray-600 sm:col-start-2 sm:col-span-1 sm:text-base">
-            Mi formación me enseñó a analizar sistemas completos, entender cómo interactúan sus partes y diseñar soluciones confiables. En Virtual Flow aplico ese enfoque a los procesos de cada negocio: identificamos tareas manuales y oportunidades de mejora, y las convertimos en soluciones digitales y automatizaciones prácticas.
+            Mi formación me enseñó a analizar sistemas completos, entender cómo interactúan sus partes y diseñar soluciones confiables. En Virtual Flow aplico ese enfoque a los procesos de cada negocio: identificamos tareas manuales y oportunidades de mejora, y las convertimos en soluciones digitales y automatizaciones prácticas. Desde Virtual Flow impulso además ELABS, nuestra iniciativa de investigación aplicada, y programas de formación en inteligencia artificial para docentes universitarios e investigadores.
           </p>
         </motion.div>
 

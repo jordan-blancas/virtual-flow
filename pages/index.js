@@ -1,4 +1,5 @@
 import Hero from "../components/Hero";
+import AreasDeTrabajo from "../components/AreasDeTrabajo";
 import Beneficios from "../components/Beneficios";
 import Proceso from "../components/Proceso";
 import Formulario from "../components/Formulario";
@@ -12,6 +13,7 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <AreasDeTrabajo />
       <Beneficios />
       <Proceso />
       <Formulario />

@@ -15,8 +15,8 @@ const proceso = [
 
 const cifras = [
   { valor: "24/7", etiqueta: "Reservas y cobros" },
-  { valor: "+40", etiqueta: "Plataformas lanzadas" },
   { valor: "100%", etiqueta: "A tu medida" },
+  { valor: "I+D", etiqueta: "Investigación aplicada con ELABS" },
 ];
 
 const fade = (delay = 0) => ({
@@ -42,7 +42,7 @@ export default function Hero() {
             className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-xs font-semibold tracking-wide text-white/90 backdrop-blur-md"
           >
             <span className="h-1.5 w-1.5 rounded-full bg-yellow-300 shadow-[0_0_12px_rgba(253,224,71,0.9)]" />
-            AUTOMATIZACIÓN PARA NEGOCIOS
+            VIRTUAL FLOW · EMPRESA TECNOLÓGICA INDEPENDIENTE
           </motion.span>
 
           <motion.h1
@@ -55,9 +55,17 @@ export default function Hero() {
             </span>
           </motion.h1>
 
+          <motion.p {...fade(0.15)} className="mt-5 text-lg font-semibold text-yellow-200 sm:text-xl">
+            Automatización, investigación e inteligencia.
+          </motion.p>
+
           <motion.p {...fade(0.2)} className="mt-6 max-w-xl text-lg leading-relaxed text-white/85 sm:text-xl">
-            Automatizamos tareas, agendamos clientes y conectamos con sistemas de pago.
-            Todo sin complicarte.
+            Desarrollamos soluciones digitales, impulsamos la investigación aplicada e integramos
+            inteligencia artificial para transformar organizaciones, procesos y conocimiento.
+          </motion.p>
+
+          <motion.p {...fade(0.25)} className="mt-4 max-w-xl text-base leading-relaxed text-white/75">
+            Automatizamos tareas, agendamos clientes y conectamos con sistemas de pago. Todo sin complicarte.
           </motion.p>
 
           <motion.div {...fade(0.3)} className="mt-9 flex flex-col gap-3 sm:flex-row">
