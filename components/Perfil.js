@@ -53,7 +53,7 @@ export default function Perfil() {
             Fundador y director de Virtual Flow · Ingeniero consultor · Docente universitario e investigador
           </p>
           <p className="col-span-2 whitespace-normal text-sm leading-relaxed text-gray-600 sm:col-start-2 sm:col-span-1 sm:text-base">
-            En Virtual Flow analizamos sistemas completos, entendemos cómo interactúan sus partes y diseñamos soluciones confiables para empresas, universidades, equipos de investigación y otras organizaciones: identificamos tareas manuales y oportunidades de mejora, y las convertimos en soluciones digitales y automatizaciones prácticas. Impulsamos además ELABS, nuestra iniciativa de investigación aplicada, y programas de formación en inteligencia artificial para docentes universitarios, investigadores y equipos institucionales. Jordan Blancas lidera y es responsable del desarrollo de Virtual Flow, con formación en ingeniería, consultoría y docencia universitaria.
+            En Virtual Flow analizamos sistemas completos, entendemos cómo interactúan sus partes y diseñamos soluciones confiables para empresas, universidades, equipos de investigación y otras organizaciones: identificamos tareas manuales y oportunidades de mejora, y las convertimos en soluciones digitales y automatizaciones prácticas. Impulsamos además iniciativas de investigación aplicada y programas de formación en inteligencia artificial para docentes universitarios, investigadores y equipos institucionales.
           </p>
         </motion.div>
 
