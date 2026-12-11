@@ -56,7 +56,7 @@ export default function Ecosistema() {
           <p className="mt-5 max-w-lg text-lg leading-relaxed text-white/85">
             Virtual Flow desarrolla software, inteligencia artificial, automatización e infraestructura
             digital, tanto para iniciativas del ecosistema como en colaboración con organizaciones
-            externas, también en otros países.
+            externas, a nivel global.
           </p>
           <p className="mt-4 max-w-lg leading-relaxed text-white/80">
             Lo que construimos viaja hacia cada iniciativa y cada organización; lo que aprendemos en el

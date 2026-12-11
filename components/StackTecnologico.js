@@ -50,9 +50,9 @@ export default function StackTecnologico() {
             proyecto, para que los datos fluyan de una herramienta a otra sin copiarlos a mano.
           </p>
           <ul className="mt-8 space-y-3 text-white/90">
-            <li className="flex gap-3"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-yellow-300" />Una persona reserva o se inscribe y paga; el sistema lo registra y le confirma por correo.</li>
-            <li className="flex gap-3"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-yellow-300" />Un bot responde las consultas frecuentes de usuarios, estudiantes o socios.</li>
-            <li className="flex gap-3"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-yellow-300" />La IA resume, clasifica y prepara respuestas o análisis de datos para el equipo.</li>
+            <li className="flex gap-3"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-yellow-300" />Sensores y medidores envían lecturas por MQTT que pueden registrarse y mostrarse en un tablero en tiempo real.</li>
+            <li className="flex gap-3"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-yellow-300" />Los sistemas institucionales pueden interoperar entre sí, manteniendo trazabilidad de cada dato y proceso.</li>
+            <li className="flex gap-3"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-yellow-300" />La IA puede analizar los datos para generar indicadores y alertas que apoyen las decisiones del equipo.</li>
           </ul>
         </div>
 

@@ -30,12 +30,12 @@ const beneficios = [
 ];
 
 const automatizaciones = [
-  { titulo: "Reservas y agenda", Icono: CalendarDaysIcon },
-  { titulo: "Cobros y pagos en línea", Icono: CreditCardIcon },
-  { titulo: "Facturación electrónica", Icono: DocumentTextIcon },
-  { titulo: "Recordatorios y avisos", Icono: BellAlertIcon },
-  { titulo: "Seguimiento de usuarios y contactos", Icono: UserGroupIcon },
-  { titulo: "Reportes automáticos", Icono: ChartBarIcon },
+  { titulo: "Tableros e indicadores en tiempo real", Icono: ChartBarIcon },
+  { titulo: "Alertas y reportes automáticos", Icono: BellAlertIcon },
+  { titulo: "Integración de datos y trazabilidad", Icono: DocumentTextIcon },
+  { titulo: "Sensores y medidores IoT vía MQTT", Icono: UserGroupIcon },
+  { titulo: "Monitoreo energético y de procesos", Icono: CalendarDaysIcon },
+  { titulo: "Reservas y cobros en línea", Icono: CreditCardIcon },
 ];
 
 export default function Beneficios() {

@@ -47,7 +47,7 @@ export default function AreasDeTrabajo() {
           <p className="mt-5 text-lg text-gray-600">
             Desarrollamos software, IA, automatización e infraestructura digital para empresas, universidades,
             equipos de investigación y otras organizaciones, tanto en iniciativas del ecosistema como en
-            colaboración con terceros, también en otros países.
+            colaboración con terceros, a nivel global.
           </p>
         </div>
 
