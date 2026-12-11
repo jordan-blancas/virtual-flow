@@ -45,9 +45,8 @@ export default function AreasDeTrabajo() {
             Tres frentes, un mismo propósito
           </h2>
           <p className="mt-5 text-lg text-gray-600">
-            Desarrollamos software, IA, automatización e infraestructura digital para empresas, universidades,
-            equipos de investigación y otras organizaciones, tanto en iniciativas del ecosistema como en
-            colaboración con terceros, a nivel global.
+            Desarrollamos software, inteligencia artificial, automatización e infraestructura digital para empresas, universidades,
+            equipos de investigación y otras organizaciones a nivel global.
           </p>
         </div>
 
