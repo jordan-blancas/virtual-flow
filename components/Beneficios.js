@@ -25,12 +25,12 @@ const beneficios = [
   },
   {
     titulo: "Atención y gestión en cualquier horario",
-    descripcion: "Usuarios, estudiantes, socios o clientes reservan, se inscriben y pagan a cualquier hora, sin responder mensaje por mensaje.",
+    descripcion: "Los equipos coordinan solicitudes, inscripciones y pagos con confirmaciones y seguimiento automatizados.",
     Icono: ArrowTrendingUpIcon,
   },
   {
     titulo: "Control total en un panel",
-    descripcion: "Reservas, cobros, inscripciones y datos en un solo lugar, disponible desde cualquier dispositivo.",
+    descripcion: "Procesos, datos e indicadores centralizados para que las áreas responsables consulten su avance desde cualquier dispositivo.",
     Icono: ChartBarIcon,
   },
 ];
