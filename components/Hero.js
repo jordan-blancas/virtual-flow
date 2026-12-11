@@ -65,7 +65,7 @@ export default function Hero() {
           </motion.p>
 
           <motion.p {...fade(0.25)} className="mt-4 max-w-xl text-base leading-relaxed text-white/75">
-            Trabajamos con empresas, universidades, equipos de investigación y otras organizaciones, a nivel global.
+            Trabajamos con empresas, universidades, equipos de investigación y otras organizaciones a nivel global.
           </motion.p>
 
           <motion.div {...fade(0.3)} className="mt-9 flex flex-col gap-3 sm:flex-row">

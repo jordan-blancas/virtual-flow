@@ -55,12 +55,13 @@ export default function Ecosistema() {
           </h2>
           <p className="mt-5 max-w-lg text-lg leading-relaxed text-white/85">
             Virtual Flow desarrolla software, inteligencia artificial, automatización e infraestructura
-            digital, tanto para iniciativas del ecosistema como en colaboración con organizaciones
-            externas, a nivel global.
+            digital para empresas, universidades, equipos de investigación y otras organizaciones a
+            nivel global.
           </p>
           <p className="mt-4 max-w-lg leading-relaxed text-white/80">
-            Lo que construimos viaja hacia cada iniciativa y cada organización; lo que aprendemos en el
-            camino regresa a Virtual Flow. Ese aprendizaje compartido mejora las siguientes soluciones.
+            Las soluciones que desarrollamos llegan a los proyectos de las organizaciones con las que
+            trabajamos, y lo que aprendemos en esos proyectos regresa a Virtual Flow. Ese aprendizaje
+            compartido mejora las siguientes soluciones.
           </p>
           <ul className="mt-8 space-y-3 text-white/90">
             <li className="flex gap-3"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-yellow-300" /><span><strong>VATIO</strong> — negocios, estrategia y activos energéticos.</span></li>

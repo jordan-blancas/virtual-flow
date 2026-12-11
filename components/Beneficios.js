@@ -9,6 +9,12 @@ import {
   DocumentTextIcon,
   BellAlertIcon,
   UserGroupIcon,
+  PresentationChartLineIcon,
+  ArrowsRightLeftIcon,
+  ClipboardDocumentCheckIcon,
+  CpuChipIcon,
+  BoltIcon,
+  ExclamationTriangleIcon,
 } from "@heroicons/react/24/outline";
 
 const beneficios = [
@@ -30,12 +36,18 @@ const beneficios = [
 ];
 
 const automatizaciones = [
-  { titulo: "Tableros e indicadores en tiempo real", Icono: ChartBarIcon },
-  { titulo: "Alertas y reportes automáticos", Icono: BellAlertIcon },
-  { titulo: "Integración de datos y trazabilidad", Icono: DocumentTextIcon },
-  { titulo: "Sensores y medidores IoT vía MQTT", Icono: UserGroupIcon },
-  { titulo: "Monitoreo energético y de procesos", Icono: CalendarDaysIcon },
-  { titulo: "Reservas y cobros en línea", Icono: CreditCardIcon },
+  { titulo: "Reservas y agenda", Icono: CalendarDaysIcon },
+  { titulo: "Cobros y pagos en línea", Icono: CreditCardIcon },
+  { titulo: "Facturación electrónica", Icono: DocumentTextIcon },
+  { titulo: "Recordatorios y avisos", Icono: BellAlertIcon },
+  { titulo: "Seguimiento de usuarios y contactos", Icono: UserGroupIcon },
+  { titulo: "Reportes automáticos", Icono: ChartBarIcon },
+  { titulo: "Tableros e indicadores en tiempo real", Icono: PresentationChartLineIcon },
+  { titulo: "Integración de datos entre sistemas", Icono: ArrowsRightLeftIcon },
+  { titulo: "Trazabilidad de datos y procesos", Icono: ClipboardDocumentCheckIcon },
+  { titulo: "Sensores y medidores IoT vía MQTT", Icono: CpuChipIcon },
+  { titulo: "Monitoreo energético y de procesos", Icono: BoltIcon },
+  { titulo: "Alertas operativas automáticas", Icono: ExclamationTriangleIcon },
 ];
 
 export default function Beneficios() {

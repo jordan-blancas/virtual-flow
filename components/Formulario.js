@@ -113,16 +113,16 @@ export default function Formulario() {
             Deja de operar a mano. <span>Diseñemos el plan de automatización de tu organización.</span>
           </h2>
           <p className={styles.lead}>
-            En una sesión 1 a 1 analizamos cómo funciona hoy tu organización y te mostramos qué automatizar primero para ganar tiempo, mejorar la atención y ordenar la información.
+            En una sesión 1 a 1 analizamos los procesos, objetivos y flujos de información de tu organización para identificar oportunidades concretas de automatización, integración tecnológica e inteligencia artificial.
           </p>
           <div className={styles.trustList}>
-            <p><span className={styles.trustDot} /> Estudiamos tu organización y detectamos dónde se pierden tiempo y recursos</p>
-            <p><span className={styles.trustDot} /> Armamos el lienzo de modelo de negocio, programa o proyecto</p>
-            <p><span className={styles.trustDot} /> Mapeamos el proceso actual, de la primera consulta a la entrega o el cobro</p>
-            <p><span className={styles.trustDot} /> Priorizamos qué automatizar primero según su impacto y retorno</p>
-            <p><span className={styles.trustDot} /> Te recomendamos las herramientas y las tecnologías e integraciones ideales</p>
-            <p><span className={styles.trustDot} /> Definimos el flujo de reservas, inscripciones, pagos y seguimiento</p>
-            <p><span className={styles.trustDot} /> Sales con un plan de automatización a la medida de tu organización</p>
+            <p><span className={styles.trustDot} /> Revisamos los procesos, sistemas y flujos de información de tu organización</p>
+            <p><span className={styles.trustDot} /> Detectamos tareas manuales, puntos de fricción y oportunidades de mejora</p>
+            <p><span className={styles.trustDot} /> Exploramos posibilidades de automatización, análisis de datos e IA</p>
+            <p><span className={styles.trustDot} /> Consideramos sensores, medidores y tableros cuando el proyecto lo requiere</p>
+            <p><span className={styles.trustDot} /> Priorizamos iniciativas según impacto, viabilidad y recursos disponibles</p>
+            <p><span className={styles.trustDot} /> Definimos un alcance inicial, las tecnologías necesarias y los próximos pasos</p>
+            <p><span className={styles.trustDot} /> Te llevas una ruta de trabajo clara para tu organización</p>
           </div>
           <p className={styles.consultationPrice}>
             La consulta cuesta <strong>$50 USD</strong> y se paga al reservar. Si contratas una implementación con nosotros dentro de 30 días, descontamos ese monto del proyecto.
